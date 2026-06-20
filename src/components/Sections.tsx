@@ -83,7 +83,7 @@ export const Sections = () => {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <FadeIn className="lg:col-span-7 h-[500px] rounded-xl">
                 <ParallaxImage 
-                  src="https://lh3.googleusercontent.com/aida/AP1WRLs7jBRDfJkvyULdJn0P3W3ylt24_sPgs-QQDr3Mg7Y4QQ0FLIqTBszHmF-k10-6eseoSkhArW9auE6LZ7wF_uabUxA2K2gQ_kSOTqFjXw3vMRDoOaGg5_LboOTt4JwE2UHc_eRVuCkDtOQwSwyT_FCqhZ1SENpvUhksjMXbxObOKMHxz_PDOGFxrZkbf0wQnHFfAuPxKgKdzxUrI06-D3NxFVh14UDXQ8gEoktaHYVOkoN3CS_KjEvYmiU"
+                  src="https://images.pexels.com/photos/10871565/pexels-photo-10871565.jpeg"
                   alt="Electrical Manufacturing"
                   className="w-full h-full rounded-xl"
                 />
@@ -146,7 +146,7 @@ export const Sections = () => {
               </FadeIn>
               <FadeIn delay={0.2} className="lg:col-span-7 h-[500px] rounded-xl order-1 lg:order-2">
                 <ParallaxImage 
-                  src="https://lh3.googleusercontent.com/aida/AP1WRLtCklUPVpmPpMPbAz-EGA7PVX54C8fQb6LOEmqctXukAZTo8hDBO8vDCfXJYo6AFBNpR-2VJPoneAEYEf_R8BLxSQwQgVaYr-cWhtrBGTF2OCZKPKjFyaa9jLhgFw2RNwVZKbKCwjV7Pux_1DuQ743BBEK4MwAA93n4EZoyE7JsFjSJPOScQqY1RA6YRVJZJcbI0OLse5ik5YkPn8QIdX51sUy9oM0aDCPbqKoW7bXIZIw6NiDBc86bRXM"
+                  src="https://images.pexels.com/photos/18468536/pexels-photo-18468536.jpeg"
                   alt="Government & Industrial EPC"
                   className="w-full h-full rounded-xl"
                 />
