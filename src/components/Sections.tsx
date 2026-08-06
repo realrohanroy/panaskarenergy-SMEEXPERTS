@@ -467,12 +467,16 @@ export const Sections = () => {
                 <h3 className="text-2xl font-semibold text-black dark:text-white mb-2 transition-colors duration-500">{member.name}</h3>
                 <p className="text-sm text-gray-600 dark:text-gray-400 uppercase tracking-widest mb-4 transition-colors duration-500">{member.role}</p>
                 <div className="space-y-1">
-                  <p className="text-base text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <span className="font-medium text-black dark:text-white">Education:</span> {member.edu}
-                  </p>
-                  <p className="text-base text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <span className="font-medium text-black dark:text-white">Work Experience:</span> {member.exp}
-                  </p>
+                  {member.edu && (
+                    <p className="text-base text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                      <span className="font-medium text-black dark:text-white">Education:</span> {member.edu}
+                    </p>
+                  )}
+                  {member.exp && (
+                    <p className="text-base text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                      <span className="font-medium text-black dark:text-white">Work Experience:</span> {member.exp}
+                    </p>
+                  )}
                 </div>
               </FadeIn>
             ))}
