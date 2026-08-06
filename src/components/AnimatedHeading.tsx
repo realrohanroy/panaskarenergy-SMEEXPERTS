@@ -46,14 +46,23 @@ export const AnimatedHeading: React.FC<AnimatedHeadingProps> = ({ text, classNam
     >
       {lines.map((line, lineIndex) => (
         <span key={lineIndex} className="block overflow-hidden">
-          {line.split('').map((char, charIndex) => (
-            <motion.span
-              variants={child}
-              key={`${lineIndex}-${charIndex}`}
-              className="inline-block"
-            >
-              {char === ' ' ? '\u00A0' : char}
-            </motion.span>
+          {line.split(' ').map((word, wordIndex, array) => (
+            <span key={`${lineIndex}-${wordIndex}`} className="inline-block whitespace-nowrap">
+              {word.split('').map((char, charIndex) => (
+                <motion.span
+                  variants={child}
+                  key={`${lineIndex}-${wordIndex}-${charIndex}`}
+                  className="inline-block"
+                >
+                  {char}
+                </motion.span>
+              ))}
+              {wordIndex !== array.length - 1 && (
+                <motion.span variants={child} className="inline-block">
+                  {'\u00A0'}
+                </motion.span>
+              )}
+            </span>
           ))}
         </span>
       ))}

@@ -4,7 +4,7 @@ import { FadeIn } from './FadeIn';
 import { 
   Zap, ArrowRight, Factory, Building2, Sun, Wind, 
   Wrench, PenTool, Truck, HardHat, Cable, Settings, 
-  MapPin, Mail, Phone, Check 
+  MapPin, Mail, Phone, Check, Droplets, Battery 
 } from 'lucide-react';
 
 const ParallaxImage = ({ src, alt, className }: { src: string, alt: string, className?: string }) => {
@@ -44,15 +44,15 @@ export const Sections = () => {
                   Panaskar Energy stands at the vanguard of heavy electrical infrastructure. We are the silent engine behind power grids, industrial manufacturing facilities, and renewable energy sectors worldwide.
                 </p>
                 <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
-                  Our approach bridges deep engineering heritage with modern operational scale. We manage the entire lifecycle of complex power projects—from initial procurement and design to high-voltage installation and ongoing maintenance. We don't just build grids; we architect the backbone of modern industry.
+                  Our approach bridges deep engineering heritage with modern operational scale. We manage the entire lifecycle of complex power projects from initial procurement and design to high-voltage installation and ongoing maintenance. We don't just build grids; we architect the backbone of modern industry.
                 </p>
                 <div className="grid grid-cols-2 gap-8 border-t border-black/10 dark:border-white/10 pt-8 transition-colors duration-500">
                   <div>
-                    <p className="text-3xl font-semibold text-black dark:text-white transition-colors duration-500">1.2GW+</p>
+                    <p className="text-3xl font-semibold text-black dark:text-white transition-colors duration-500">115MW+</p>
                     <p className="text-sm text-gray-600 dark:text-gray-400 uppercase mt-2 tracking-wider transition-colors duration-500">Installed Capacity</p>
                   </div>
                   <div>
-                    <p className="text-3xl font-semibold text-black dark:text-white transition-colors duration-500">400+</p>
+                    <p className="text-3xl font-semibold text-black dark:text-white transition-colors duration-500">27+</p>
                     <p className="text-sm text-gray-600 dark:text-gray-400 uppercase mt-2 tracking-wider transition-colors duration-500">Active Projects</p>
                   </div>
                 </div>
@@ -61,8 +61,8 @@ export const Sections = () => {
             <FadeIn delay={0.2} className="relative h-[600px] rounded-xl">
               <div className="absolute inset-0 bg-black/5 dark:bg-white/5 translate-x-4 translate-y-4 rounded-xl border border-black/10 dark:border-white/10 transition-colors duration-500"></div>
               <ParallaxImage 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHqdKCz1LwQti1IMD00qtOibaCgEGNcY34A9Rj3SI59y9W_lo39UCc7GPw_E6Qjiz1Zw3VIB8xX-BXF1hJlNXarRS5MyMJbzWRhMMDodRqhbDMuGR5JgDxxGiinA8RTSGjUWVPQSOfXZ7v8Hjlxfj3jnX1WO56wRpaBlxyHneu1lFBpR7lvdLbaveOp0MLW8J53SdPdds3l9GyGlGOjXADqCgfJr5i_g8Edi3cJZjXSQFUw86KvjExenFcYTmi98YL6T7OK4wolRg"
-                alt="Infrastructure"
+                src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=1200&q=80"
+                alt="Renewable Energy and Zero Carbon"
                 className="absolute inset-0 w-full h-full rounded-xl z-10"
               />
             </FadeIn>
@@ -79,81 +79,7 @@ export const Sections = () => {
           </FadeIn>
 
           <div className="space-y-32">
-            {/* Service 1 */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <FadeIn className="lg:col-span-7 h-[500px] rounded-xl">
-                <ParallaxImage 
-                  src="https://images.pexels.com/photos/10871565/pexels-photo-10871565.jpeg"
-                  alt="Electrical Manufacturing"
-                  className="w-full h-full rounded-xl"
-                />
-              </FadeIn>
-              <FadeIn delay={0.2} className="lg:col-span-5 lg:pl-8">
-                <div className="flex items-center gap-4 mb-6">
-                  <Factory className="w-8 h-8 text-black dark:text-white transition-colors duration-500" />
-                  <h3 className="text-2xl font-semibold text-black dark:text-white transition-colors duration-500">Electrical Manufacturing</h3>
-                </div>
-                <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
-                  State-of-the-art production of high-voltage transformers, switchgears, and custom control panels. Our ISO-certified facilities ensure absolute precision and reliability for mission-critical industrial applications.
-                </p>
-                <ul className="space-y-4 mb-8">
-                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>Custom Switchgear Assembly</span>
-                  </li>
-                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>Power Transformer Production</span>
-                  </li>
-                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>Control & Protection Panels</span>
-                  </li>
-                </ul>
-                <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
-                  View Details <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </a>
-              </FadeIn>
-            </div>
-
-            {/* Service 2 */}
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              <FadeIn className="lg:col-span-5 lg:pr-8 order-2 lg:order-1">
-                <div className="flex items-center gap-4 mb-6">
-                  <Building2 className="w-8 h-8 text-black dark:text-white transition-colors duration-500" />
-                  <h3 className="text-2xl font-semibold text-black dark:text-white transition-colors duration-500">Government & Industrial EPC</h3>
-                </div>
-                <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
-                  Turnkey Engineering, Procurement, and Construction services for federal and massive industrial sites. We manage end-to-end delivery of complex substations and grid expansions with rigorous adherence to regulatory standards.
-                </p>
-                <ul className="space-y-4 mb-8">
-                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>High-Voltage Substation Design</span>
-                  </li>
-                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>Transmission Line Implementation</span>
-                  </li>
-                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>Regulatory Compliance Management</span>
-                  </li>
-                </ul>
-                <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
-                  View Details <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                </a>
-              </FadeIn>
-              <FadeIn delay={0.2} className="lg:col-span-7 h-[500px] rounded-xl order-1 lg:order-2">
-                <ParallaxImage 
-                  src="https://images.pexels.com/photos/18468536/pexels-photo-18468536.jpeg"
-                  alt="Government & Industrial EPC"
-                  className="w-full h-full rounded-xl"
-                />
-              </FadeIn>
-            </div>
-
-            {/* Service 3 */}
+            {/* 1. Solar Energy Solutions */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <FadeIn className="lg:col-span-7 h-[500px] rounded-xl">
                 <ParallaxImage 
@@ -181,7 +107,7 @@ export const Sections = () => {
                   </li>
                   <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
                     <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
-                    <span>Energy Storage Systems</span>
+                    <span>Rooftop & Commercial Solar</span>
                   </li>
                 </ul>
                 <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
@@ -190,7 +116,7 @@ export const Sections = () => {
               </FadeIn>
             </div>
 
-            {/* Service 4 */}
+            {/* 2. Wind Energy Solutions */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <FadeIn className="lg:col-span-5 lg:pr-8 order-2 lg:order-1">
                 <div className="flex items-center gap-4 mb-6">
@@ -227,11 +153,159 @@ export const Sections = () => {
               </FadeIn>
             </div>
 
-            {/* Service 5 */}
+            {/* 3. Industry EPC */}
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <FadeIn className="lg:col-span-7 h-[500px] rounded-xl">
                 <ParallaxImage 
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ9yslE1sPaqf0PnaCU2imxOmQ9kBUMEWwd6Gjs8TokUN89nrl6Xrg43r2cMwAWqiHScdhXgYtsO5bqAoVGw8JjOjcs84MwUua0Du8iBC1E-6qJtNGJFAXY9PtexaEtAxTph7uMBgrFFaSkxmOk1oRWyyPqS3STV8KfwjBMWu-Ev55wWnq-nTm3Ko_GMDdhpS32en6J5I-iX8ndLKvt86J9Kqk2N_yRl78L0OoDRAK8-QK6oIZhpLTbmtY1DjfTBU1apHjACH6D8E"
+                  src="https://images.pexels.com/photos/18468536/pexels-photo-18468536.jpeg"
+                  alt="Industry EPC"
+                  className="w-full h-full rounded-xl"
+                />
+              </FadeIn>
+              <FadeIn delay={0.2} className="lg:col-span-5 lg:pl-8">
+                <div className="flex items-center gap-4 mb-6">
+                  <Building2 className="w-8 h-8 text-black dark:text-white transition-colors duration-500" />
+                  <h3 className="text-2xl font-semibold text-black dark:text-white transition-colors duration-500">Industry EPC</h3>
+                </div>
+                <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
+                  Turnkey Engineering, Procurement, and Construction services for industrial sites. We manage end-to-end delivery of complex substations and grid expansions with rigorous adherence to regulatory standards.
+                </p>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>High-Voltage Substation Design</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Transmission Line Implementation</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Regulatory Compliance Management</span>
+                  </li>
+                </ul>
+                <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
+                  View Details <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </FadeIn>
+            </div>
+
+            {/* 4. Hydro PowerPlant */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <FadeIn className="lg:col-span-5 lg:pr-8 order-2 lg:order-1">
+                <div className="flex items-center gap-4 mb-6">
+                  <Droplets className="w-8 h-8 text-black dark:text-white transition-colors duration-500" />
+                  <h3 className="text-2xl font-semibold text-black dark:text-white transition-colors duration-500">Hydro PowerPlant</h3>
+                </div>
+                <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
+                  Comprehensive infrastructure solutions for hydroelectric power generation. We specialize in robust civil engineering and electrical systems tailored to harness water power efficiently and sustainably.
+                </p>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Hydraulic Turbines & Generators</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Control & Switchyard Systems</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Dam Infrastructure Management</span>
+                  </li>
+                </ul>
+                <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
+                  View Details <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </FadeIn>
+              <FadeIn delay={0.2} className="lg:col-span-7 h-[500px] rounded-xl order-1 lg:order-2">
+                <ParallaxImage 
+                  src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1200&q=80"
+                  alt="Hydro PowerPlant Solutions"
+                  className="w-full h-full rounded-xl"
+                />
+              </FadeIn>
+            </div>
+
+            {/* 5. BESS (Battery Energy Storage System) */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <FadeIn className="lg:col-span-7 h-[500px] rounded-xl">
+                <ParallaxImage 
+                  src="https://images.pexels.com/photos/2569839/pexels-photo-2569839.jpeg"
+                  alt="Battery Energy Storage Systems"
+                  className="w-full h-full rounded-xl"
+                />
+              </FadeIn>
+              <FadeIn delay={0.2} className="lg:col-span-5 lg:pl-8">
+                <div className="flex items-center gap-4 mb-6">
+                  <Battery className="w-8 h-8 text-black dark:text-white transition-colors duration-500" />
+                  <h3 className="text-2xl font-semibold text-black dark:text-white transition-colors duration-500">BESS Solutions</h3>
+                </div>
+                <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
+                  Advanced Battery Energy Storage Systems designed for grid stabilization, peak shaving, and renewable integration. We provide scalable solutions to ensure a resilient and continuous power supply.
+                </p>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Grid-Scale Battery Storage</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Renewable Energy Integration</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Microgrid Support Systems</span>
+                  </li>
+                </ul>
+                <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
+                  View Details <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </FadeIn>
+            </div>
+
+            {/* 6. Electrical Manufacturing */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <FadeIn className="lg:col-span-5 lg:pr-8 order-2 lg:order-1">
+                <div className="flex items-center gap-4 mb-6">
+                  <Factory className="w-8 h-8 text-black dark:text-white transition-colors duration-500" />
+                  <h3 className="text-2xl font-semibold text-black dark:text-white transition-colors duration-500">Electrical Manufacturing</h3>
+                </div>
+                <p className="text-base text-gray-600 dark:text-gray-400 mb-8 leading-relaxed transition-colors duration-500">
+                  State-of-the-art production of high-voltage transformers, switchgears, and custom control panels. Our ISO-certified facilities ensure absolute precision and reliability for mission-critical industrial applications.
+                </p>
+                <ul className="space-y-4 mb-8">
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Custom Switchgear Assembly</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Power Transformer Production</span>
+                  </li>
+                  <li className="flex items-start gap-3 text-gray-700 dark:text-gray-300 transition-colors duration-500">
+                    <Check className="w-5 h-5 text-black dark:text-white shrink-0 mt-0.5 transition-colors duration-500" />
+                    <span>Control & Protection Panels</span>
+                  </li>
+                </ul>
+                <a href="#" className="text-sm text-black dark:text-white uppercase tracking-wider hover:text-gray-600 dark:hover:text-gray-300 transition-colors flex items-center gap-2 group">
+                  View Details <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </a>
+              </FadeIn>
+              <FadeIn delay={0.2} className="lg:col-span-7 h-[500px] rounded-xl order-1 lg:order-2">
+                <ParallaxImage 
+                  src="https://images.unsplash.com/photo-1563770660941-20978e870e26?auto=format&fit=crop&w=1200&q=80"
+                  alt="Electrical Manufacturing"
+                  className="w-full h-full rounded-xl"
+                />
+              </FadeIn>
+            </div>
+
+            {/* 7. Operations & Maintenance */}
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <FadeIn className="lg:col-span-7 h-[500px] rounded-xl">
+                <ParallaxImage 
+                  src="https://images.pexels.com/photos/10871565/pexels-photo-10871565.jpeg"
                   alt="Operations & Maintenance"
                   className="w-full h-full rounded-xl"
                 />
@@ -366,30 +440,27 @@ export const Sections = () => {
               {
                 name: "Mr. Shankar Ganpat Panaskar",
                 role: "Founder & Promoter",
-                edu: "10th Pass",
                 exp: "55 Years",
-                share: "51%"
+               
               },
               {
                 name: "Mr. Sagar Shankar Panaskar",
                 role: "Co-Founder / Director",
                 edu: "MBA Finance",
                 exp: "23 Years",
-                share: "39%"
               },
               {
                 name: "Mrs. Lalita Deepak Panaskar",
                 role: "Director",
                 edu: "M.A.",
                 exp: "9 Years",
-                share: "5%"
               },
               {
                 name: "Mugdha Sagar Shankar",
                 role: "Director",
                 edu: "B.Com",
                 exp: "7 Years",
-                share: "5%"
+               
               }
             ].map((member, i) => (
               <FadeIn key={i} delay={i * 0.1} className="border-l-2 border-black/20 dark:border-white/20 pl-8 py-2">
@@ -401,9 +472,6 @@ export const Sections = () => {
                   </p>
                   <p className="text-base text-gray-700 dark:text-gray-300 transition-colors duration-500">
                     <span className="font-medium text-black dark:text-white">Work Experience:</span> {member.exp}
-                  </p>
-                  <p className="text-base text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                    <span className="font-medium text-black dark:text-white">Shareholding:</span> {member.share}
                   </p>
                 </div>
               </FadeIn>
@@ -425,16 +493,30 @@ export const Sections = () => {
               </p>
               <div className="space-y-6">
                 <div className="flex items-center gap-5 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                  <MapPin className="w-6 h-6 text-black dark:text-white transition-colors duration-500" />
-                  <span className="text-base">Nashik, Maharashtra, India</span>
+                  <MapPin className="w-6 h-6 shrink-0 text-black dark:text-white transition-colors duration-500" />
+                  <span className="text-base">DADOBA ROAD, SATPUR, NASHIK - 422007,<br/>Maharashtra</span>
                 </div>
                 <div className="flex items-center gap-5 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                  <Mail className="w-6 h-6 text-black dark:text-white transition-colors duration-500" />
-                  <span className="text-base">exspert1426@gmail.com</span>
+                  <Mail className="w-6 h-6 shrink-0 text-black dark:text-white transition-colors duration-500" />
+                  <span className="text-base">panaskarenergy@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-5 text-gray-700 dark:text-gray-300 transition-colors duration-500">
-                  <Phone className="w-6 h-6 text-black dark:text-white transition-colors duration-500" />
+                  <Phone className="w-6 h-6 shrink-0 text-black dark:text-white transition-colors duration-500" />
                   <span className="text-base">+91-9930555521</span>
+                </div>
+                
+                <div className="mt-8 pt-4 w-full">
+                  <iframe 
+                    src="https://maps.google.com/maps?q=DADOBA%20ROAD,%20SATPUR,%20NASHIK%20-%20422007,%20Maharashtra&t=&z=14&ie=UTF8&iwloc=&output=embed" 
+                    width="100%" 
+                    height="250" 
+                    style={{ border: 0, borderRadius: '0.75rem' }} 
+                    allowFullScreen 
+                    loading="lazy" 
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="Office Location Map"
+                    className="shadow-sm border border-black/10 dark:border-white/10"
+                  ></iframe>
                 </div>
               </div>
             </FadeIn>
@@ -479,26 +561,36 @@ export const Sections = () => {
               <Zap className="w-6 h-6 fill-black dark:fill-white transition-colors duration-500" />
               Panaskar
             </a>
-            <p className="text-gray-600 dark:text-gray-400 mb-8 max-w-xs leading-relaxed transition-colors duration-500">
+            <p className="text-gray-600 dark:text-gray-400 max-w-xs leading-relaxed transition-colors duration-500">
               Engineering the backbone of global industrial infrastructure.
             </p>
-            <p className="text-sm text-gray-500">© 2026 Panaskar Energy Infrastructure Group. All rights reserved.</p>
+          </div>
+          <div className="col-span-1 flex flex-col gap-4">
+            <span className="text-sm font-semibold uppercase text-black dark:text-white tracking-wider mb-2 transition-colors duration-500">Quick Links</span>
+            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#about">About Us</a>
+            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#services">Core Offerings</a>
+            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#capabilities">Capabilities</a>
           </div>
           <div className="col-span-1 flex flex-col gap-4">
             <span className="text-sm font-semibold uppercase text-black dark:text-white tracking-wider mb-2 transition-colors duration-500">Company</span>
-            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Regulatory Information</a>
-            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Office Locations</a>
-            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Investors</a>
+            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Leadership</a>
+            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Careers</a>
+            <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#contact">Contact Us</a>
           </div>
           <div className="col-span-1 flex flex-col gap-4">
-            <span className="text-sm font-semibold uppercase text-black dark:text-white tracking-wider mb-2 transition-colors duration-500">Legal</span>
+            <span className="text-sm font-semibold uppercase text-black dark:text-white tracking-wider mb-2 transition-colors duration-500">Legal & Impact</span>
             <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Privacy Policy</a>
             <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Terms of Service</a>
-          </div>
-          <div className="col-span-1 flex flex-col gap-4">
-            <span className="text-sm font-semibold uppercase text-black dark:text-white tracking-wider mb-2 transition-colors duration-500">Impact</span>
             <a className="text-gray-600 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors duration-200" href="#">Sustainability Report</a>
           </div>
+        </div>
+
+        {/* Footer Bottom Strip */}
+        <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-16 mt-20 pt-8 border-t border-black/10 dark:border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 transition-colors duration-500">
+          <p className="text-sm text-gray-500 text-center md:text-left">© 2026 Panaskar Energy Infrastructure Group. All rights reserved.</p>
+          <p className="text-sm text-gray-500 text-center md:text-right">
+            Crafted with ♡ by <a href="https://smeexperts.in" target="_blank" rel="noopener noreferrer" className="text-black dark:text-white hover:underline font-medium transition-colors duration-500">SME Experts</a>
+          </p>
         </div>
       </footer>
     </div>
